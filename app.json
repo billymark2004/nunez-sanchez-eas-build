@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "camara-galeria",
+    "slug": "camara-galeria",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nunezsanchez.billy.camaragaleria"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.nunezsanchez.billy.camaragaleria",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "recordAudioAndroid": true,
+          "microphonePermission": "Permitir acceso al micrófono para grabar videos con sonido",
+          "cameraPermission": "Permitir acceso a la cámara para tomar fotos y videos"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "savePhotosPermission": "Permitir guardar fotos y videos de la práctica",
+          "granularPermissions": [],
+          "photosPermission": "Acceso a fotos para la práctica"
+        }
+      ],
+      "expo-video"
+    ],
+    "owner": "billy2004",
+    "extra": {
+      "eas": {
+        "projectId": "576800a5-588b-4278-a87a-df9d20b3c97f"
+      }
+    }
+  }
+}
